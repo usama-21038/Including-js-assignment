@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Something</title>
+     <!-- link daisyUI CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.24/dist/full.min.css" rel="stylesheet" type="text/css" />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="style/style.css">
+</head>
+<body class="common-bg poppins-thin px-24 py-5">
+   <header>
+     <nav class="flex justify-between items-center bg-white  px-5 py-2 rounded-md">
+            <div class="flex items-center justify-center ">
+                <img src="style/assets/logo.png" alt="">
+                <h1 class="ml-1 text-[#00303C]">Dev<span class="font-bold">Board</span></h1>
+            </div>
+           <div>
+            <button id="backBtn" class="btn btn-primary">Back to Desk</button>
+           </div>
+        </nav>
+   </header>
+
+   <main>
+<div class="flex justify-center items-center m-5">
+    <h1 class="font-bold text-black">Blogs</h1>
+</div>
+
+<div>
+    <div class="bg-white text-black mb-3 p-3 rounded-md">
+        <p class="font-bold">Question-1: What are the different ways to select an element in the DOM?</p>
+        <hr class="border-deshed-1 border-gray-300 my-3 ">
+        <p>The different ways to select an element in the DOM is: <br>1. Using getElementById <br>Syntax: document.getElementById('id') <br>2. Using getElementsByClassName <br>Syntax:  document.getElementsByClassName('class') <br>3. Using getElementsByTagName <br>Syntax: document.getElementsByTagName('tag') <br>4. Using querySelector <br>Syntax: document.querySelector('selector') <br>5. Using querySelectorAll <br>Syntax: document.querySelectorAll('selector')</p>
+    </div>
+<div class="bg-white text-black mb-3 p-3 rounded-md">
+    <p class="font-bold">Question-2: What is the difference between innerHTML, innerText, and textContent ?</p>
+    <hr class="border-deshed-1 border-gray-300 my-3 ">
+    <p>The difference between innerHTML, innerText, and textContent : <br>.innerHTML shows HTML with tags <br>.innerText shows only visible text <br>.textContent shows all text withour HTML</p>
+</div>
+<div class="bg-white text-black mb-3 p-3 rounded-md">
+    <p class="font-bold">Question-3: What is event delegation in the DOM?</p>
+    <hr class="border-deshed-1 border-gray-300 my-3 ">
+    <p>Event Delegation is basically a pattern to handle events efficiently. Instead of adding an event listener to each and every similar element, we can add an event listener to a parent element and call an event on a particular target using the .target property of the event object.</p>
+</div>
+<div class="bg-white text-black mb-3 p-3 rounded-md">
+    <p class="font-bold">Question-4: What is event bubbling in the DOM?</p>
+    <hr class="border-deshed-1 border-gray-300 my-3 ">
+    <p>Event bubbling in JavaScript is a mechanism where an event triggered on a child element propagates upward through its ancestors in the DOM. It allows parent elements to respond to events triggered by their child elements.</p>
+</div>
+<div class="bg-white text-black mb-3 p-3 rounded-md">
+    <p class="font-bold">Question-5: How do you create, add, and remove elements using JavaScript?</p>
+    <hr class="border-deshed-1 border-gray-300 my-3 ">
+    <p>To create, add, and remove an element using JavaScript, select an id from the HTML and perform the following operations on it. <br><br></p>
+    <p>1. Create an Element : <br>const p = document.createElement('p');<br>p.textContent = "Hello World"; <br> <br>2. Add an Element : <br>document.body.appendChild(p);<br><br>3. Remove an Element : <br> const element = document.getElementById('myElement');<br>element.remove();<br></p>
+</div>
+</div>
+   </main>
+
+
+   <script>
+    // backbtn linking
+document.getElementById('backBtn').addEventListener('click',function(){
+    window.location.href="./index.html";
+})
+   </script>
+</body>
+</html>
